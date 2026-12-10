@@ -1,6 +1,6 @@
 # Dilux Lane — Creative Portfolio
 
-The personal portfolio of Dilux Lane, AI-native builder and founder of Zyberlane. Inspired by Jishnu Mondal.
+The personal portfolio of Dilux Lane, AI-native builder and founder of Zyberlane, as a concept project. Inspired by Jishnu Mondal.
 
 **Live demo:** https://dilux-lane-creative-portfolio-website-zyberlane.vercel.app
 
